@@ -1,8 +1,6 @@
-## 疑問
+## 追加方法
 
-### マルチプラットフォームでは非対応?
+![スクリーンショット 2023-05-06 21 20 56](https://user-images.githubusercontent.com/42940731/236623676-d7ec9ac9-64ca-420d-ba0e-fa0db91be68f.png)
 
 
-![スクリーンショット 2023-05-06 21 14 54](https://user-images.githubusercontent.com/42940731/236623417-7f0345ae-65e8-4793-a6f8-64050d3b580e.png)
-
-新しいプロジェクトでxUnitプロジェクトを追加しようとするが「Webとコンソール」配下にしかない。  
+![スクリーンショット 2023-05-06 21 19 58](https://user-images.githubusercontent.com/42940731/236623640-92043f65-2033-452c-a094-f5ca8a1f93dd.png)
