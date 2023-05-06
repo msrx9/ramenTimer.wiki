@@ -12,5 +12,8 @@
 ![スクリーンショット 2023-05-06 22 42 55](https://user-images.githubusercontent.com/42940731/236627887-ce593168-79b1-4e85-9269-416d32b6807f.png)
 ![スクリーンショット 2023-05-06 22 44 08](https://user-images.githubusercontent.com/42940731/236627948-825af62a-3189-45ae-a0b3-011674a941f5.png)
 
-.dllを追加
 
+
+## 参考
+
+- [Adding xUnit Test to your .NET MAUI Project](https://cedricgabrang.medium.com/adding-xunit-test-to-your-net-maui-project-ee36c00a8542)
