@@ -9,5 +9,8 @@
 
 ![スクリーンショット 2023-05-06 21 19 58](https://user-images.githubusercontent.com/42940731/236623640-92043f65-2033-452c-a094-f5ca8a1f93dd.png)
 
-1. `プロジェクトを右クリック` > `追加` > `既存のプロジェクト…`
-1. `ramenTimer.Tests.csproj` を選択して　`開く`
+![スクリーンショット 2023-05-06 22 42 55](https://user-images.githubusercontent.com/42940731/236627887-ce593168-79b1-4e85-9269-416d32b6807f.png)
+![スクリーンショット 2023-05-06 22 44 08](https://user-images.githubusercontent.com/42940731/236627948-825af62a-3189-45ae-a0b3-011674a941f5.png)
+
+.dllを追加
+
